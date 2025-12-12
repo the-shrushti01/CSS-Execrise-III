@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Images</title>
+    <style>
+        .image-container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .styled-img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            background-color: #f0f0f0;
+            margin: 10px;
+        }
+
+        /* Image 1: Different border styles applied directly */
+        .img-1 {
+            border-top: 5px solid red;
+            border-right: 5px dashed green;
+            border-bottom: 5px double blue;
+            border-left: 5px groove purple;
+        }
+
+        /* Image 2: Different border styles applied directly */
+        .img-2 {
+            border-top: 5px dotted orange;
+            border-right: 5px solid black;
+            border-bottom: 5px ridge brown;
+            border-left: 5px inset teal;
+        }
+
+        /* Image 3: Different border styles applied directly */
+        .img-3 {
+            border-top: 5px outset gray;
+            border-right: 5px dotted yellowgreen;
+            border-bottom: 5px dashed darkviolet;
+            border-left: 5px double darkcyan;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="image-container">
+        <img class="styled-img img-1" src="C:\Users\prgat\OneDrive\Desktop\Day=2\Images\images.jpg">
+        <img class="styled-img img-2" src="C:\Users\prgat\OneDrive\Desktop\Day=2\Images\images.jpg">
+        <img class="styled-img img-3" src="C:\Users\prgat\OneDrive\Desktop\Day=2\Images\images.jpg">
+    </div>
+
+</body>
+</html>
